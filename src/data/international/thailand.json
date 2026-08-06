@@ -1,0 +1,96 @@
+{
+  "id": "thailand",
+  "name": "Thailand",
+  "regions": [
+    { "id": "bangkok-pattaya", "name": "Bangkok + Pattaya" },
+    { "id": "phuket-krabi", "name": "Phuket + Krabi" }
+  ],
+  "priceRanges": {
+    "20k-40k": {
+      "label": "₹20,000 - ₹40,000",
+      "packages": [
+        {
+          "id": "th-001",
+          "name": "Bangkok & Pattaya Highlights",
+          "summary": "Temples, floating markets, and beach nights in Bangkok and Pattaya.",
+          "regions": ["bangkok-pattaya"],
+          "durations": {
+            "4n5d": {
+              "label": "4N/5D",
+              "itinerary": [
+                { "day": 1, "title": "Arrival in Bangkok", "details": "Arrive at Suvarnabhumi, transfer to hotel, evening at Khao San Road." },
+                { "day": 2, "title": "Grand Palace + Temple Run", "details": "Visit the Grand Palace, Wat Pho and Wat Arun, evening boat ride on Chao Phraya." },
+                { "day": 3, "title": "Floating Market + Pattaya", "details": "Morning at Damnoen Saduak floating market, afternoon drive to Pattaya." },
+                { "day": 4, "title": "Coral Island", "details": "Speedboat to Coral Island, water sports and beach time, evening Alcazar show." },
+                { "day": 5, "title": "Departure", "details": "Breakfast and transfer to Bangkok airport for departure." }
+              ],
+              "hotels": [
+                { "name": "Bangkok Riverside Inn", "location": "Bangkok", "contact": "+66-2-XXX-XXXX" },
+                { "name": "Pattaya Bay Resort", "location": "Pattaya", "contact": "+66-38-XXX-XXXX" }
+              ]
+            },
+            "5n6d": {
+              "label": "5N/6D",
+              "itinerary": [
+                { "day": 1, "title": "Arrival in Bangkok", "details": "Arrive, transfer to hotel, evening markets." },
+                { "day": 2, "title": "Grand Palace + Temples", "details": "Grand Palace, Wat Pho, Wat Arun, evening river dinner cruise." },
+                { "day": 3, "title": "Floating Market + Pattaya", "details": "Damnoen Saduak market, drive to Pattaya, evening on Walking Street." },
+                { "day": 4, "title": "Coral Island", "details": "Speedboat trip, snorkeling and beach activities." },
+                { "day": 5, "title": "Nong Nooch Gardens", "details": "Cultural show and elephant village at Nong Nooch Tropical Garden." },
+                { "day": 6, "title": "Departure", "details": "Breakfast and transfer to Bangkok airport." }
+              ],
+              "hotels": [
+                { "name": "Bangkok Riverside Inn", "location": "Bangkok", "contact": "+66-2-XXX-XXXX" },
+                { "name": "Pattaya Bay Resort", "location": "Pattaya", "contact": "+66-38-XXX-XXXX" }
+              ]
+            }
+          },
+          "pdfFile": "th-001.pdf"
+        }
+      ]
+    },
+    "40k-60k": {
+      "label": "₹40,000 - ₹60,000",
+      "packages": [
+        {
+          "id": "th-002",
+          "name": "Phuket & Krabi Island Hopper",
+          "summary": "Island hopping, limestone cliffs, and Phi Phi island adventures.",
+          "regions": ["phuket-krabi"],
+          "durations": {
+            "4n5d": {
+              "label": "4N/5D",
+              "itinerary": [
+                { "day": 1, "title": "Arrival in Phuket", "details": "Arrive at Phuket, transfer to Patong beach hotel, sunset at Promthep Cape." },
+                { "day": 2, "title": "Phi Phi Islands", "details": "Full-day speedboat trip to Maya Bay, Phi Phi Don and snorkeling." },
+                { "day": 3, "title": "Drive to Krabi", "details": "Scenic drive to Krabi, check-in, evening at Ao Nang beach." },
+                { "day": 4, "title": "Hong Island + Railay", "details": "Longtail boat to Hong Island lagoon and Railay beach rock climbing views." },
+                { "day": 5, "title": "Departure", "details": "Breakfast, leisure, transfer to Krabi airport." }
+              ],
+              "hotels": [
+                { "name": "Patong Sunset Bay", "location": "Phuket", "contact": "+66-76-XXX-XXXX" },
+                { "name": "Ao Nang Cliff View", "location": "Krabi", "contact": "+66-75-XXX-XXXX" }
+              ]
+            },
+            "5n6d": {
+              "label": "5N/6D",
+              "itinerary": [
+                { "day": 1, "title": "Arrival in Phuket", "details": "Arrive, transfer to Patong, evening beach walk." },
+                { "day": 2, "title": "Phi Phi Islands", "details": "Speedboat tour to Phi Phi, snorkeling and Maya Bay." },
+                { "day": 3, "title": "Big Buddha + Old Town", "details": "Visit Big Buddha, Chalong temple and Phuket old town." },
+                { "day": 4, "title": "Krabi by Longtail", "details": "Drive to Krabi, afternoon longtail tour of Railay and Phra Nang cave." },
+                { "day": 5, "title": "Hong Island Lagoon", "details": "Island hopping to Hong Island, Kayaking through the lagoon." },
+                { "day": 6, "title": "Departure", "details": "Breakfast and transfer to Krabi airport." }
+              ],
+              "hotels": [
+                { "name": "Patong Sunset Bay", "location": "Phuket", "contact": "+66-76-XXX-XXXX" },
+                { "name": "Ao Nang Cliff View", "location": "Krabi", "contact": "+66-75-XXX-XXXX" }
+              ]
+            }
+          },
+          "pdfFile": "th-002.pdf"
+        }
+      ]
+    }
+  }
+}

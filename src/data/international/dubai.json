@@ -1,0 +1,53 @@
+{
+  "id": "dubai",
+  "name": "Dubai (UAE)",
+  "regions": [
+    { "id": "downtown", "name": "Downtown Dubai" },
+    { "id": "desert", "name": "Desert Safari Belt" }
+  ],
+  "priceRanges": {
+    "40k-70k": {
+      "label": "₹40,000 - ₹70,000",
+      "packages": [
+        {
+          "id": "du-001",
+          "name": "Dubai City Lights & Desert",
+          "summary": "Burj Khalifa, desert safari, and the glitz of downtown Dubai.",
+          "regions": ["downtown", "desert"],
+          "durations": {
+            "4n5d": {
+              "label": "4N/5D",
+              "itinerary": [
+                { "day": 1, "title": "Arrival in Dubai", "details": "Arrive at DXB, transfer to downtown hotel, evening at Dubai Marina." },
+                { "day": 2, "title": "Burj Khalifa + Dubai Mall", "details": "At the Top Burj Khalifa, Dubai Mall and the Dubai Fountain show." },
+                { "day": 3, "title": "Desert Safari", "details": "Dune bashing, camel rides, BBQ dinner and Tanoura show in the desert." },
+                { "day": 4, "title": "Abra Ride + Old Dubai", "details": "Dubai Creek abra ride, Gold Souk, Spice Souk and Al Fahidi district." },
+                { "day": 5, "title": "Departure", "details": "Breakfast, checkout and transfer to the airport." }
+              ],
+              "hotels": [
+                { "name": "Downtown Palm Heights Hotel", "location": "Downtown Dubai", "contact": "+971-4-XXX-XXXX" },
+                { "name": "Al Fahidi Heritage Stay", "location": "Bur Dubai", "contact": "+971-4-XXX-XXXX" }
+              ]
+            },
+            "5n6d": {
+              "label": "5N/6D",
+              "itinerary": [
+                { "day": 1, "title": "Arrival in Dubai", "details": "Arrive, transfer to hotel, evening at the marina promenade." },
+                { "day": 2, "title": "Burj Khalifa + Fountain", "details": "Observation deck, Dubai Mall, evening fountain show." },
+                { "day": 3, "title": "Desert Safari", "details": "Full desert adventure with dune bashing and dinner under the stars." },
+                { "day": 4, "title": "Palm Jumeirah + Aquaventure", "details": "Visit Palm Jumeirah, the Atlantis and Aquaventure waterpark." },
+                { "day": 5, "title": "Old Dubai + Marina Cruise", "details": "Souks and heritage walk, evening dhow dinner cruise on the Marina." },
+                { "day": 6, "title": "Departure", "details": "Breakfast and transfer to the airport." }
+              ],
+              "hotels": [
+                { "name": "Downtown Palm Heights Hotel", "location": "Downtown Dubai", "contact": "+971-4-XXX-XXXX" },
+                { "name": "Marina Pearl Suites", "location": "Dubai Marina", "contact": "+971-4-XXX-XXXX" }
+              ]
+            }
+          },
+          "pdfFile": "du-001.pdf"
+        }
+      ]
+    }
+  }
+}

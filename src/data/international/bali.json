@@ -1,0 +1,53 @@
+{
+  "id": "bali",
+  "name": "Bali (Indonesia)",
+  "regions": [
+    { "id": "ubud", "name": "Ubud + Uluwatu" },
+    { "id": "nusa", "name": "Nusa Penida Islands" }
+  ],
+  "priceRanges": {
+    "40k-70k": {
+      "label": "₹40,000 - ₹70,000",
+      "packages": [
+        {
+          "id": "ba-001",
+          "name": "Temples, Rice Terraces & Beaches",
+          "summary": "Ubud culture, Uluwatu cliffs and Balinese hospitality.",
+          "regions": ["ubud", "nusa"],
+          "durations": {
+            "4n5d": {
+              "label": "4N/5D",
+              "itinerary": [
+                { "day": 1, "title": "Arrival in Bali", "details": "Arrive at Ngurah Rai, transfer to Ubud, evening at the Campuhan ridge." },
+                { "day": 2, "title": "Tegalalang + Water Temple", "details": "Rice terraces of Tegalalang, Tirta Empul water temple and a coffee farm." },
+                { "day": 3, "title": "Uluwatu Sunset + Kecak", "details": "Drive to Uluwatu temple for sunset, Kecak fire dance, seafood dinner." },
+                { "day": 4, "title": "Uluwatu Beaches", "details": "Leisure at Padang Padang and Bingin beaches, cave visit." },
+                { "day": 5, "title": "Departure", "details": "Breakfast, last-minute shopping in Seminyak, transfer to airport." }
+              ],
+              "hotels": [
+                { "name": "Ubud Ricefield Villa", "location": "Ubud", "contact": "+62-361-XXX-XXXX" },
+                { "name": "Uluwatu Cliff Resort", "location": "Uluwatu", "contact": "+62-361-XXX-XXXX" }
+              ]
+            },
+            "5n6d": {
+              "label": "5N/6D",
+              "itinerary": [
+                { "day": 1, "title": "Arrival in Bali", "details": "Arrive, transfer to Ubud villa, evening welcome dinner." },
+                { "day": 2, "title": "Tegalalang + Tirta Empul", "details": "Rice terraces, water temple, silver-smith village." },
+                { "day": 3, "title": "Mount Batur Sunrise", "details": "Pre-dawn trek to Mount Batur summit for sunrise, hot springs after." },
+                { "day": 4, "title": "Uluwatu + Kecak Dance", "details": "Uluwatu temple sunset, Kecak fire dance, Jimbaran seafood dinner." },
+                { "day": 5, "title": "Nusa Penida Day Trip", "details": "Fast boat to Nusa Penida, Kelingking viewpoint and Broken Beach." },
+                { "day": 6, "title": "Departure", "details": "Breakfast and transfer to the airport." }
+              ],
+              "hotels": [
+                { "name": "Ubud Ricefield Villa", "location": "Ubud", "contact": "+62-361-XXX-XXXX" },
+                { "name": "Uluwatu Cliff Resort", "location": "Uluwatu", "contact": "+62-361-XXX-XXXX" }
+              ]
+            }
+          },
+          "pdfFile": "ba-001.pdf"
+        }
+      ]
+    }
+  }
+}

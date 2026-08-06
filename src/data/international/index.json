@@ -1,0 +1,7 @@
+{
+  "countries": [
+    { "id": "thailand", "name": "Thailand" },
+    { "id": "dubai", "name": "Dubai (UAE)" },
+    { "id": "bali", "name": "Bali (Indonesia)" }
+  ]
+}

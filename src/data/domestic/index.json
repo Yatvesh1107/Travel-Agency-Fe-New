@@ -1,0 +1,7 @@
+{
+  "states": [
+    { "id": "maharashtra", "name": "Maharashtra" },
+    { "id": "goa", "name": "Goa" },
+    { "id": "kerala", "name": "Kerala" }
+  ]
+}
