@@ -100,6 +100,7 @@ export default function EnquiryForm({ onSuccess }) {
 
     setSubmitting(true)
     try {
+      const pkg = visiblePackages.find((p) => p.id === packageId)
       await sendTransportEnquiry({
         name: form.name,
         phone: form.phone,
@@ -109,7 +110,8 @@ export default function EnquiryForm({ onSuccess }) {
         message: form.message,
         travelType: mode === 'international' ? 'International' : 'Domestic',
         region: level1Name,
-        package: packageId
+        package: packageId,
+        packageName: pkg?.name || ''
       })
       onSuccess()
     } catch (err) {
